@@ -1,0 +1,62 @@
+                             AGOCO DAILY OIL PRODUCTION & OPERATIONS REPORT
+                                       FOR DAY ENDING 24:00 HRS:15/02/2026                 PRINT DATE: 16/02/2026
+MARSA AL HARIGA
+SHUTDOWN FIGURE         3,283,000   Bbls           TEMP.         81       F      NO. OF TANKS       9
+TOTAL STOCK             2,229,201   Bbls           PRESSURE      14      PSI     API               38
+RECEIVED FROM SARIR      182,202    Bbls           SALT           9      PTB     BS&W               0       %
+DELIV. TO TOBRUK REF.    15,417     Bbls           TANKER NAME     DESCRIPTION   LOAD Bbls    FROM       TO
+READY FOR SHIPMENT      1,150,000   Bbls           RIVERA          NEXT TANKER     600,000 15/02/2026
+AVAILABLE STOCK         1,778,000   Bbls           FEARLESS WARRIORPART CARGO      114,687 13/02/2026 14/02/2026
+ULLAGE DAYS                 5       Days
+DRAINED WATER                       Bbls
+UNAVAILABLE STOCK       451,000     Bbls
+SARIR                             GAS 22.81        MMSCF
+NO. OF WELLS              294   WELLS              TOTAL OIL PUMPED(SARIR+MESSLA)TO TOBRUK 186,647         Bbls
+PRODUCTION + COND       136,803 Bbls               TOTAL SARIR CRUDE+COND PUMPED TO TOBRUK 128,464         Bbls
+CONDENSATE                753    Bbls              TOTAL OIL PUMPED(SARIR+MESSLA) TO RASCO       0         Bbls
+PRODUCTION OIL          136,050 Bbls               BLEND         6689  Bbls   GAS TO GMRA        0         MMSCF
+SARIR CRUDE PUMPED      128,464 Bbls               SALT            7   PTB    MOL API         37.93
+PUMPED TO RASCO            0     Bbls              TEMP.          124    F    SARIR API
+SARIR CRUDE TO REF.      9,403   Bbls              TOBRUK PRESS 372     PSI   BS&W             .05          %
+Production Share                 Bbls              RASCO PRESS     0    PSI   CHEM. CONSUMP.  .405         GTB
+MESSLA                            GAS 23.456       MMSCF
+NO. OF WELLS               83   WELLS              TEMP.       124       F    API             39.4
+PROD. + RECOVER          59,474 Bbls               PRESSURE    73      PSI    BS&W             .06          %
+RECOVER NET OIL             0    Bbls              SALT        21      PTB    CHEM CONSUMP.   .523         GTB
+PRODUCTION               59,474 Bbls                RC.API      0     RC.SALT         0      RC.BSW         0
+PUMPED                   60,897 Bbls
+PRODUCTION SHARE                    Bbls
+MAGID                               GAS     2.26MMSCF
+NO. OF WELLS               5        WELLS       TEMP.            76       F      API               40.1
+PRODUCTION               2,120      Bbls        PRESSURE        275      PSI     BS&W              .05      %
+PUMPED                   4,180      Bbls        SALT             3       PTB     CHEM CONSUMP.    2.358    GTB
+NNU-51                               GAS 12.419 MMSCF
+NO. OF WELLS               45       WELLS       TEMP.            90       F      API               36.6
+PRODUCTION               26,907     Bbls        PRESSURE         60      PSI     BS&W              .05      %
+PUMPED                   25,906     Bbls        SALT             51      PTB     CHEM CONSUMP.    2.576    GTB
+NA-91                                GAS 16.842 MMSCF
+NO. OF WELLS               70       WELLS       TEMP.            98       F      API               35.2
+PRODUCTION               31,535     Bbls        PRESSURE         60      PSI     BS&W               .3      %
+PUMPED                   30,811     Bbls        SALT            206      PTB     CHEM CONSUMP.    4.297    GTB
+LATEEF                               GAS   0    MMSCF
+NO. OF WELLS                2       WELLS       TEMP.            86       F      API              29.1
+PRODUCTION                 99       Bbls        PRESSURE        280      PSI     BS&W              .6       %
+PUMPED                     99       Bbls        SALT                     PTB     CHEM CONSUMP.      0      GTB
+BEDA                                 GAS  1.87  MMSCF
+NO. OF WELLS               58       WELLS       TEMP.             0       F      API                0
+PRODUCTION               12,621     Bbls        PRESSURE          0      PSI     BS&W               0       %
+PUMPED                      0       Bbls        SALT              0      PTB     CHEM CONSUMP.    .043     GTB
+HAMADA                               GAS  4.15  MMSCF
+NO. OF WELLS                52      WELLS       TEMP.            75       F      API              39.4
+PRODUCTION                6,918     Bbls        PRESSURE        654      PSI     BS&W             .075      %
+PUMPED                   25,446     Bbls        SALT             1       PTB     CHEM CONSUMP.      0      GTB
+TAHARA                               GAS  3.9   MMSCF
+NO. OF WELLS               6        WELLS       TEMP.            87       F      API               41.6
+PRODUCTION               7,590      Bbls        PRESSURE        213      PSI     BS&W              .05      %
+PUMPED                   7,580      Bbls        SALT             9       PTB     CHEM CONSUMP.    2.635    GTB
+ALL AGOCO FIELDS
+TOTAL NO. OF WELLS        615       WELLS                                SARIR OIL COMPANY
+TOTAL PRODUCTION        284,067     Bbls           PUMPED       37,003   Bbls    SALT              2       PTB
+TOTAL PUMPED            283,383     Bbls           TEMP.         108      F      API              39.6
+TOTAL GAS PRODUCED        88        MMSCF          PRESSURE.     59      PSI     BS&W              0        %
+
