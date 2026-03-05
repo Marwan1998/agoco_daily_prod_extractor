@@ -38,9 +38,9 @@ return [
         'PUMPED TO RASCO' => 'pumped_to_rasco',
         'SARIR CRUDE TO REF.' => 'sarir_crud_to_ref',
         'Production Share' => 'production_share',
-        'TOTAL OIL PUMPED(SARIR+MESSLA)TO TOBRUK' => 'totl_oil_pumped_sarir_messla_to_tobruk',
+        'TOTAL OIL PUMPED(SARIR+MESSLA)TO TOBRUK' => 'total_oil_pumped_sarir_messla_to_tobruk',
         'TOTAL SARIR CRUDE+COND PUMPED TO TOBRUK' => 'total_sarir_crud_and_cond_pumped_to_tobruk',
-        'TOTAL OIL PUMPED(SARIR+MESSLA) TO RASCO' => 'totl_oil_pumped_sarir_messla_to_rasco',
+        'TOTAL OIL PUMPED(SARIR+MESSLA) TO RASCO' => 'total_oil_pumped_sarir_messla_to_rasco',
         'BLEND' => 'blend',
         'SALT' => 'salt',
         'TEMP.' => 'temp',
@@ -72,13 +72,13 @@ return [
 
 
 
-    'MAGID' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'CHEM CONSUMP'],
-    'NNU-51' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'CHEM CONSUMP'],
-    'NA-91' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'CHEM CONSUMP'],
-    'LATEEF' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CCHEM CONSUMP.' => 'CHEM CONSUMP'],
-    'BEDA' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'CHEM CONSUMP'],
-    'HAMADA' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'CHEM CONSUMP'],
-    'TAHARA' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'CHEM CONSUMP'],
+    'MAGID' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'chem_consump'],
+    'NNU-51' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'chem_consump'],
+    'NA-91' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'chem_consump'],
+    'LATEEF' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CCHEM CONSUMP.' => 'chem_consump'],
+    'BEDA' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'chem_consump'],
+    'HAMADA' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'chem_consump'],
+    'TAHARA' => ['GAS' => 'gas', 'NO. OF WELLS' => 'no_of_wells', 'PRODUCTION' => 'production', 'PUMPED' => 'pumped', 'TEMP.' => 'temp', 'PRESSURE' => 'pressure', 'SALT' => 'salt', 'API' => 'api', 'BS&W' => 'bsw', 'CHEM CONSUMP.' => 'chem_consump'],
     
 
     'ALL AGOCO FIELDS' => [

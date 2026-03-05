@@ -22,7 +22,7 @@ class ExcelProductionReportExtractor
 
         foreach ($rows as $row) {
 
-            logger($row);
+            // logger($row);
 
             $row = array_map(fn ($v) => trim((string)$v), $row);
 
